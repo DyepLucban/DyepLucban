@@ -15,6 +15,8 @@
 
 </div>
 
+<div style="font-size: 16px">
+
 ## 👨‍💻 About Me
   I'm a **BACKEND DEVELOPER** who turns messy, complex requirements into dependable, scalable systems. My current focus is **AI engineering**: designing LLM-powered applications, retrieval pipelines, and agent workflows.
 
@@ -23,16 +25,22 @@
   - 🎮 Interested in **game development** with **Unity** (a hobby I want to return to)
   - 📫 Open to conversations about **backend development**, **AI development**, and **collaborations**
 
-## 🧰 Stacks
+</div>
 
-- **⚙️ Backend**: PHP, Node.js, Python, JavaScript, TypeScript
-  - **🏗️ Frameworks**: Laravel, Express.js, Adonis.js, FastAPI, Sails.js
-- **🎨 Frontend**: HTML, CSS, JavaScript, TypeScript
-  - **🏗️ Frameworks**: React.js, Vue.js, Tailwind CSS
-- **🗄️ Databases**: MySQL, PostgreSQL, MongoDB, pgvector
-- **🤖 AI Development**: Python, FastAPI, LangChain, LangGraph, LangSmith, RAG, LLM, Agents, MCP, Harness
-- **🎮 Game Development**: C#, Unity, Unreal Engine
-- **🛠️ Tools**: Git, GitHub, Docker, Claude Code, OpenCode, GitHub Copilot
+<div style="font-size: 16px">
+
+  ## 🧰 Stacks
+
+  - **⚙️ Backend**: PHP, Node.js, Python, JavaScript, TypeScript
+    - **🏗️ Frameworks**: Laravel, Express.js, Adonis.js, FastAPI, Sails.js
+  - **🎨 Frontend**: HTML, CSS, JavaScript, TypeScript
+    - **🏗️ Frameworks**: React.js, Vue.js, Tailwind CSS
+  - **🗄️ Databases**: MySQL, PostgreSQL, MongoDB, pgvector
+  - **🤖 AI Development**: Python, FastAPI, LangChain, LangGraph, LangSmith, RAG, LLM, Agents, MCP, Harness
+  - **🎮 Game Development**: C#, Unity, Unreal Engine
+  - **🛠️ Tools**: Git, GitHub, Docker, Claude Code, OpenCode, GitHub Copilot
+
+</div>
 
 
 ## 📊 GitHub Stats
@@ -48,7 +56,7 @@
 
 ---
 
-<div align="center" style="font-size: 14px">
+<div align="center" style="font-size: 16px">
 
   ### 🤝 Let's build something together
 
