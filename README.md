@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=2C8FBF&center=true&vCenter=true&width=640&lines=Turning+complex+requirements+into;Reliable%2C+scalable+products;Backend+%7C+APIs+%7C+Real-time+systems;Making+games+with+Unity+on+the+side" alt="Typing SVG"/>
 </a>
 
-<br/>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeffrey-lucban/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://jeplucban.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucbanjep@gmail.com)
@@ -17,75 +15,25 @@
 
 </div>
 
----
-
 ## 👨‍💻 About Me
+  I'm a **BACKEND DEVELOPER** who turns messy, complex requirements into dependable, scalable systems. My current focus is **AI engineering**: designing LLM-powered applications, retrieval pipelines, and agent workflows.
 
-I'm a **backend developer** who enjoys taking messy, complex requirements and shaping them into dependable, scalable systems.
+  - 📍 Based in **General Trias, Cavite, Philippines**
+  - 🤖 Building **AI applications** and using AI-assisted tools (**Claude Code**, **GitHub Copilot**, **OpenCode**) to speed up code reviews, testing, and integrations
+  - 🎮 Interested in **game development** with **Unity** (a hobby I want to return to)
+  - 📫 Open to conversations about **backend development**, **AI development**, and **collaborations**
 
-- 📍 Based in **General Trias, Cavite, Philippines**
-- 🎮 Passionate about **creating games with Unity**
-- 🤖 Use AI-assisted tools (**Claude Code**, **GitHub Copilot**) to speed up code reviews, testing, and integrations
-- 📫 Open to conversations about backend work, collaborations, and game projects
+## 🧰 Stacks
 
----
+- **⚙️ Backend**: PHP, Node.js, Python, JavaScript, TypeScript
+  - **🏗️ Frameworks**: Laravel, Express.js, Adonis.js, FastAPI, Sails.js
+- **🎨 Frontend**: HTML, CSS, JavaScript, TypeScript
+  - **🏗️ Frameworks**: React.js, Vue.js, Tailwind CSS
+- **🗄️ Databases**: MySQL, PostgreSQL, MongoDB, pgvector
+- **🤖 AI Development**: Python, FastAPI, LangChain, LangGraph, LangSmith, RAG, LLM, Agents, MCP, Harness
+- **🎮 Game Development**: C#, Unity, Unreal Engine
+- **🛠️ Tools**: Git, GitHub, Docker, Claude Code, OpenCode, GitHub Copilot
 
-## 🧰 Tech Stack
-
-<table>
-  <tr>
-    <td width="160"><b>🌐 Frontend</b></td>
-    <td>
-      <img height="36" src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,vue" alt="Frontend"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>⚙️ Backend</b></td>
-    <td>
-      <img height="36" src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python" alt="Backend"/>
-      <br/>
-      <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter"/>
-      <img src="https://img.shields.io/badge/Sails.js-14A2B8?style=flat-square&logo=sailsdotjs&logoColor=white" alt="Sails.js"/>
-      <img src="https://img.shields.io/badge/AdonisJS-5A45FF?style=flat-square&logo=adonisjs&logoColor=white" alt="AdonisJS"/>
-      <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🗄️ Databases</b></td>
-    <td>
-      <img height="36" src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" alt="Databases"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🤖 AI Development</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-      <img src="https://img.shields.io/badge/LLM-6D28D9?style=flat-square" alt="LLM"/>
-      <img src="https://img.shields.io/badge/RAG_Pipeline-0EA5E9?style=flat-square" alt="RAG Pipeline"/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-      <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangSmith"/>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph"/>
-      <img src="https://img.shields.io/badge/Agent_Harness-F59E0B?style=flat-square" alt="Agent Harness"/>
-      <img src="https://img.shields.io/badge/AI_Agent-10B981?style=flat-square" alt="AI Agent"/>
-      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🎮 Game Dev</b></td>
-    <td>
-      <img height="36" src="https://skillicons.dev/icons?i=cs,unity,unrealengine" alt="Game Development"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🛠️ Tools</b></td>
-    <td>
-      <img height="36" src="https://skillicons.dev/icons?i=git,github,docker" alt="Tools"/>
-    </td>
-  </tr>
-</table>
-
----
 
 ## 📊 GitHub Stats
 
@@ -100,10 +48,12 @@ I'm a **backend developer** who enjoys taking messy, complex requirements and sh
 
 ---
 
-<div align="center">
+<div align="center" style="font-size: 14px">
 
-⭐ Feel free to explore my repositories, and let's connect!
+  ### 🤝 Let's build something together
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" alt="footer" width="100%"/>
+  Open to **backend**, **AI development**, and **collaboration** opportunities.
+  Feel free to explore my repositories or reach out on [LinkedIn](https://www.linkedin.com/in/jeffrey-lucban/).
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" alt="footer" width="100%"/>
 
 </div>
