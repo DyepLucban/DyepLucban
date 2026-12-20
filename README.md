@@ -38,7 +38,7 @@
   - **🗄️ Databases**: MySQL, PostgreSQL, MongoDB, pgvector
   - **🤖 AI Development**: Python, FastAPI, LangChain, LangGraph, LangSmith, RAG, LLM, Agents, MCP, Harness
   - **🎮 Game Development**: C#, Unity, Unreal Engine
-  - **🛠️ Tools**: Git, GitHub, Docker, Claude Code, OpenCode, GitHub Copilot
+  - **🛠️ Tools**: Git, GitHub, Docker, Claude Code, Codex, Hermes Agent, OpenCode, GitHub Copilot
 
 </div>
 
